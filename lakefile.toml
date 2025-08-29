@@ -1,0 +1,10 @@
+name = "fmcmon"
+version = "0.1.0"
+defaultTargets = ["fmcmon"]
+
+[[lean_lib]]
+name = "Fmcmon"
+
+[[lean_exe]]
+name = "fmcmon"
+root = "Main"
