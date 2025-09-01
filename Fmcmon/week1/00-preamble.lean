@@ -39,23 +39,65 @@ elab "#typeCheck " termStx:term " : " typeStx:term : command =>
     catch | _ => throwError "failure"
 
 
-def Cmd : Type := sorry
-def sup : Prop → Cmd := sorry
-notation "Suponha" " __" => sup
-def ifthenis [Add N] : Prop × (N × N → N) × (N → Prop) → Prop := sorry
-notation "Se " "__," " então " "x" "__" " y " "é " "__" => ifthenis
-def Person : Type := sorry
-def casaGato : Person × Nat → Prop := sorry
-notation "Na " " casa "  " de " "__" " tem " "__" " gatos " => casaGato
-def City : Type := sorry
-def moraJunto : Person × City × Nat → Prop := sorry
-notation "__" " mora " " em " "__," " junto " " com " "__" " habitantes" => moraJunto
 def Var : Type := sorry
-def existe : Var × Type × Prop → Prop := sorry
-notation "Existe " "__:__" "tal" "que" "__" => existe
-def seja : Type → Cmd := sorry
-notation "Seja" "x" ":" "__" "tal" "que" "x=x" => seja
-def como : Prop × Person → Cmd := sorry
-notation "Como" "__," "logo" "__" "é" "inocente" => como
-def divide : Type × Int × Int → Cmd := sorry
-notation "n|m" "⇐≝⇒" "(∃k" ":" "__" ")[" "__=__]" => divide
+def Real : Type := sorry
+def Set : Type → Type := sorry
+def Cmd : Type := sorry
+def Person : Type := sorry
+def City : Type := sorry
+def Country : Type := sorry
+def Lang : Type := sorry
+
+def fmc24_1 : Prop → Cmd := sorry
+notation "Suponha" " __" => fmc24_1
+
+def fmc24_2 [Add N] : Prop × (N × N → N) × (N → Prop) → Prop := sorry
+notation "Se " "__," " então " "x" "__" " y " "é " "__" => fmc24_2
+
+def fmc24_3 : Person × Nat → Prop := sorry
+notation "Na " " casa "  " de " "__" " tem " "__" " gatos " => fmc24_3
+
+def fmc24_4 : Person × City × Nat → Prop := sorry
+notation "__" " mora " " em " "__," " junto " " com " "__" " habitantes" => fmc24_4
+
+def fmc24_5 : Var × Type × Prop → Prop := sorry
+notation "Existe " "__:__" "tal" "que" "__" => fmc24_5
+
+def fmc24_6 : Type → Cmd := sorry
+notation "Seja" "x" ":" "__" "tal" "que" "x=x" => fmc24_6
+
+def fmc24_7 : Prop × Person → Cmd := sorry
+notation "Como" "__," "logo" "__" "é" "inocente" => fmc24_7
+
+def fmc24_8 : Type × Int × Int → Cmd := sorry
+notation "n|m" "⇐≝⇒" "(∃k" ":" "__" ")[" "__=__]" => fmc24_8
+
+def fmc23_1 : Person → Prop := sorry
+notation "um" "amigo" "de" "__" "fala" "grego" => fmc23_1
+
+def fmc23_2 : Person × Lang × Nat → Prop := sorry
+notation "__" "fala" "__" "e" "mais" "__" "linguas" "fluentemente" => fmc23_2
+
+def fmc23_3 : Var × Prop → Prop := sorry
+notation "Para" "todo" "__:Int," "__" => fmc23_3
+
+def fmc23_6 [Add N] : Prop × N × (N → Prop) → Prop := sorry
+notation "Se" "__," "então" "__+1" "é" "__" => fmc23_6
+
+def fmc23_7 : Prop × Int → Cmd := sorry
+notation "Como" "__," "logo" "__" "é" "par" => fmc23_7
+
+def fmc22_1 : Person × Lang → Prop := sorry
+notation "A" "mãe" "de" "__" "fala" "__" => fmc22_1
+
+def fmc22_2 : Var × Prop → Cmd := sorry
+notation "Seja" "__:Int" "tal" "que" "__" => fmc22_2
+
+def fmc22_4 : Person := sorry
+notation "a" "irmã" "de" "Thanos" => fmc22_4
+
+def fmc22_6 : Prop → Cmd := sorry
+notation "Como" "__," "logo" "p+1" "é" "par" => fmc22_6
+
+def fmc22_8 : City × Nat → Prop := sorry
+notation "A" "cidade" "__" "tem" "__" "habitantes" => fmc22_8

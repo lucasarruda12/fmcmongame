@@ -35,11 +35,11 @@ A gente vai tentar fazer um pouco dos dois por aqui :D
 - Baseado em Teoria dos Tipos!
 -/
 
-#typeCheck (Suponha __) :
-#typeCheck Na casa de __ tem __ gatos :
-#typeCheck (Se __, então x __ y é __) :
-#typeCheck __ mora em __, junto com __ habitantes :
-#typeCheck Existe __:__ tal que __ :
-#typeCheck Seja x : __ tal que x=x :
-#typeCheck Como __, logo __ é inocente :
-#typeCheck n|m ⇐≝⇒ (∃k : __)[__=__] :
+#typeCheck (Suponha __) : sorry
+#typeCheck Na casa de __ tem __ gatos : sorry
+#typeCheck Se __, então x __ y é __ : sorry
+#typeCheck __ mora em __, junto com __ habitantes : sorry
+#typeCheck Existe __:__ tal que __ : sorry
+#typeCheck Seja x : __ tal que x=x : sorry
+#typeCheck Como __, logo __ é inocente : sorry
+#typeCheck n|m ⇐≝⇒ (∃k : __)[__=__] : sorry
